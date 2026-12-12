@@ -1,15 +1,14 @@
 <!DOCTYPE html>
-<html lang="id">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="cbt-gas-url" content="" />
+<html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="cbt-gas-url" content="https://script.google.com/macros/s/AKfycbzww_BgXl3Eg5VnImx9DS4I2JCpmUWx8p5As5fVD8_OvfFW0IIbRiIPA_-V038c3V0P/exec">
   <title>CBT Remedial Informatika Kelas VII — SMP Negeri 18 Baubau</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
   <script>
     tailwind.config = {
       theme: {
@@ -72,38 +71,40 @@
         <!-- SVG Logo Sekolah -->
         <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-white/10 border border-skyaccent-400/40 flex items-center justify-center shrink-0">
           <svg class="w-6 h-6 text-skyaccent-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
-            <path d="M2 17l10 5 10-5"/>
-            <path d="M2 12l10 5 10-5"/>
+            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+            <path d="M2 17l10 5 10-5"></path>
+            <path d="M2 12l10 5 10-5"></path>
           </svg>
         </div>
         <div class="min-w-0">
           <h1 class="text-sm sm:text-base font-bold tracking-tight truncate">CBT REMEDIAL INFORMATIKA KELAS VII</h1>
-          <p class="text-xs text-skyaccent-200 truncate">SMP NEGERI 18 BAUBAU &bull; Tahun Pelajaran 2026/2027</p>
+          <p class="text-xs text-skyaccent-200 truncate">SMP NEGERI 18 BAUBAU • Tahun Pelajaran 2026/2027</p>
         </div>
       </div>
 
       <div id="header-actions" class="flex items-center gap-2">
-        <button id="btn-storage-info" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-medium text-skyaccent-100 transition">
-          <i data-lucide="cloud" class="w-3.5 h-3.5 text-skyaccent-400"></i>
-          <span class="hidden sm:inline">Database GAS</span>
-        </button>
-        <div id="header-user-badge" class="hidden items-center gap-2"></div>
+        <button id="btn-storage-info" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-medium text-skyaccent-100 transition"><span class="w-2 h-2 rounded-full bg-emerald-400"></span><span class="hidden sm:inline">GAS Terhubung</span></button>
+        <div id="header-user-badge" class="flex items-center gap-2">
+          <span class="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-skyaccent-500/20 text-skyaccent-200 text-xs font-semibold">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="shield-check" class="lucide lucide-shield-check w-3.5 h-3.5"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg> Admin / Guru
+          </span>
+          <button id="btn-admin-logout" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-red-500/90 hover:bg-red-600 text-white text-xs font-semibold transition">
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="log-out" class="lucide lucide-log-out w-3.5 h-3.5"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" x2="9" y1="12" y2="12"></line></svg> Keluar
+          </button>
+        </div>
       </div>
     </div>
   </header>
 
   <!-- MAIN CONTENT CONTAINER -->
-  <main id="app-main" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
-    <!-- Rendered dynamically by JS -->
-  </main>
+  <main id="app-main" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6"></main>
 
   <!-- FOOTER -->
   <footer id="app-footer" class="bg-white border-t border-slate-200 py-4 mt-auto">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
-      <span>&copy; 2026 SMP Negeri 18 Baubau &mdash; Ujian Remedial Informatika Kelas VII Semester Ganjil</span>
+      <span>© 2026 SMP Negeri 18 Baubau — Ujian Remedial Informatika Kelas VII Semester Ganjil</span>
       <span class="flex items-center gap-1 text-slate-500">
-        <i data-lucide="cloud" class="w-3.5 h-3.5 text-skyaccent-600"></i>
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="cloud" class="lucide lucide-cloud w-3.5 h-3.5 text-skyaccent-600"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path></svg>
         Didukung Database Google Apps Script (Google Sheets) &amp; Cache Lokal.
       </span>
     </div>
@@ -111,9 +112,7 @@
 
   <!-- MODAL CONTAINER -->
   <div id="modal-root" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/60 backdrop-blur-sm p-4">
-    <div id="modal-card" class="bg-white rounded-2xl shadow-2xl max-w-lg w-full max-h-[90vh] flex flex-col overflow-hidden border border-slate-200">
-      <!-- Dynamic Modal Content -->
-    </div>
+    <div id="modal-card" class="bg-white rounded-2xl shadow-2xl max-w-lg w-full max-h-[90vh] flex flex-col overflow-hidden border border-slate-200"></div>
   </div>
 
   <!-- TOAST CONTAINER -->
@@ -174,7 +173,7 @@
     // 1B. GOOGLE APPS SCRIPT (GAS) DATABASE CONNECTOR
     // =========================================================================
     const DEFAULT_GAS_CONFIG = {
-      webAppUrl: '',
+      webAppUrl: "https://script.google.com/macros/s/AKfycbzww_BgXl3Eg5VnImx9DS4I2JCpmUWx8p5As5fVD8_OvfFW0IIbRiIPA_-V038c3V0P/exec",
       autoSync: true,
       lastSyncAt: null,
       lastSyncStatus: ''
@@ -1599,16 +1598,11 @@ function doPost(e) {
           </div>
 
           ${isGasConfigured() ? `
-            <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-4 flex flex-wrap items-center justify-between gap-3 text-xs sm:text-sm text-emerald-950">
-              <div class="flex items-start gap-3">
-                <i data-lucide="cloud-check" class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5"></i>
-                <div>
-                  <strong>Database Google Apps Script Terhubung:</strong> Data kelas, siswa, soal, dan hasil ujian tersinkronisasi dengan Google Sheets.
-                </div>
+            <div class="bg-emerald-50 border border-emerald-200 rounded-2xl p-4 flex items-start gap-3 text-xs sm:text-sm text-emerald-950">
+              <i data-lucide="cloud-check" class="w-5 h-5 text-emerald-600 shrink-0 mt-0.5"></i>
+              <div>
+                <strong>Database Google Apps Script Terhubung:</strong> Data kelas, siswa, soal, dan hasil ujian tersinkronisasi dengan Google Sheets.
               </div>
-              <button id="btn-landing-sync" type="button" class="px-3.5 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-semibold inline-flex items-center gap-1.5">
-                <i data-lucide="refresh-cw" class="w-3.5 h-3.5"></i> Tarik Data Terbaru
-              </button>
             </div>
           ` : `
             <div class="bg-skyaccent-50 border border-skyaccent-200 rounded-2xl p-4 flex items-start gap-3 text-xs sm:text-sm text-navy-900">
@@ -1620,15 +1614,6 @@ function doPost(e) {
           `}
         </div>
       `;
-
-      const landSyncBtn = document.getElementById('btn-landing-sync');
-      if (landSyncBtn) {
-        landSyncBtn.onclick = async () => {
-          showToast('Menarik data terbaru dari Google Sheets...', 'info');
-          const ok = await gasPullAll(false);
-          if (ok) render();
-        };
-      }
 
       document.getElementById('go-student-login').onclick = () => {
         state.view = 'student-login';
@@ -3798,5 +3783,5 @@ Kunci: A</pre>
     }
   })();
   </script>
-</body>
-</html>
+
+</body></html>
