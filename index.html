@@ -1,14 +1,15 @@
 <!DOCTYPE html>
-<html lang="id"><head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="cbt-gas-url" content="https://script.google.com/macros/s/AKfycbzww_BgXl3Eg5VnImx9DS4I2JCpmUWx8p5As5fVD8_OvfFW0IIbRiIPA_-V038c3V0P/exec">
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="cbt-gas-url" content="" />
   <title>CBT Remedial Informatika Kelas VII — SMP Negeri 18 Baubau</title>
   <script src="https://cdn.tailwindcss.com/3.4.17"></script>
   <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <script>
     tailwind.config = {
       theme: {
@@ -71,48 +72,48 @@
         <!-- SVG Logo Sekolah -->
         <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-white/10 border border-skyaccent-400/40 flex items-center justify-center shrink-0">
           <svg class="w-6 h-6 text-skyaccent-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
-            <path d="M2 17l10 5 10-5"></path>
-            <path d="M2 12l10 5 10-5"></path>
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
           </svg>
         </div>
         <div class="min-w-0">
           <h1 class="text-sm sm:text-base font-bold tracking-tight truncate">CBT REMEDIAL INFORMATIKA KELAS VII</h1>
-          <p class="text-xs text-skyaccent-200 truncate">SMP NEGERI 18 BAUBAU • Tahun Pelajaran 2026/2027</p>
+          <p class="text-xs text-skyaccent-200 truncate">SMP NEGERI 18 BAUBAU &bull; Tahun Pelajaran 2026/2027</p>
         </div>
       </div>
 
       <div id="header-actions" class="flex items-center gap-2">
-        <button id="btn-storage-info" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-medium text-skyaccent-100 transition"><span class="w-2 h-2 rounded-full bg-emerald-400"></span><span class="hidden sm:inline">GAS Terhubung</span></button>
-        <div id="header-user-badge" class="flex items-center gap-2">
-          <span class="hidden md:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-skyaccent-500/20 text-skyaccent-200 text-xs font-semibold">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="shield-check" class="lucide lucide-shield-check w-3.5 h-3.5"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"></path><path d="m9 12 2 2 4-4"></path></svg> Admin / Guru
-          </span>
-          <button id="btn-admin-logout" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-red-500/90 hover:bg-red-600 text-white text-xs font-semibold transition">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="log-out" class="lucide lucide-log-out w-3.5 h-3.5"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path><polyline points="16 17 21 12 16 7"></polyline><line x1="21" x2="9" y1="12" y2="12"></line></svg> Keluar
-          </button>
-        </div>
+        <button id="btn-storage-info" type="button" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-xs font-medium text-skyaccent-100 transition">
+          <i data-lucide="cloud" class="w-3.5 h-3.5 text-skyaccent-400"></i>
+          <span class="hidden sm:inline">Database GAS</span>
+        </button>
+        <div id="header-user-badge" class="hidden items-center gap-2"></div>
       </div>
     </div>
   </header>
 
   <!-- MAIN CONTENT CONTAINER -->
-  <main id="app-main" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6"></main>
+  <main id="app-main" class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-6">
+    <!-- Rendered dynamically by JS -->
+  </main>
 
   <!-- FOOTER -->
   <footer id="app-footer" class="bg-white border-t border-slate-200 py-4 mt-auto">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-500">
-      <span>© 2026 SMP Negeri 18 Baubau — Ujian Remedial Informatika Kelas VII Semester Ganjil</span>
+      <span>&copy; 2026 SMP Negeri 18 Baubau &mdash; Ujian Remedial Informatika Kelas VII Semester Ganjil</span>
       <span class="flex items-center gap-1 text-slate-500">
-        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" data-lucide="cloud" class="lucide lucide-cloud w-3.5 h-3.5 text-skyaccent-600"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"></path></svg>
+        <i data-lucide="cloud" class="w-3.5 h-3.5 text-skyaccent-600"></i>
         Didukung Database Google Apps Script (Google Sheets) &amp; Cache Lokal.
       </span>
     </div>
   </footer>
 
   <!-- MODAL CONTAINER -->
-  <div id="modal-root" class="fixed inset-0 z-50 items-center justify-center bg-navy-950/60 backdrop-blur-sm p-4 hidden">
-    <div id="modal-card" class="bg-white rounded-2xl shadow-2xl max-w-lg w-full max-h-[90vh] flex flex-col overflow-hidden border border-slate-200"></div>
+  <div id="modal-root" class="fixed inset-0 z-50 hidden items-center justify-center bg-navy-950/60 backdrop-blur-sm p-4">
+    <div id="modal-card" class="bg-white rounded-2xl shadow-2xl max-w-lg w-full max-h-[90vh] flex flex-col overflow-hidden border border-slate-200">
+      <!-- Dynamic Modal Content -->
+    </div>
   </div>
 
   <!-- TOAST CONTAINER -->
@@ -173,7 +174,7 @@
     // 1B. GOOGLE APPS SCRIPT (GAS) DATABASE CONNECTOR
     // =========================================================================
     const DEFAULT_GAS_CONFIG = {
-      webAppUrl: "https://script.google.com/macros/s/AKfycbzww_BgXl3Eg5VnImx9DS4I2JCpmUWx8p5As5fVD8_OvfFW0IIbRiIPA_-V038c3V0P/exec",
+      webAppUrl: '',
       autoSync: true,
       lastSyncAt: null,
       lastSyncStatus: ''
@@ -2254,10 +2255,8 @@ function doPost(e) {
             </form>
 
             ${!isFirstSetup ? `
-              <div class="pt-3 border-t border-slate-100 text-center">
-                <button id="btn-reset-admin-pw" type="button" class="text-xs text-slate-500 hover:text-red-600 underline">
-                  Lupa kata sandi? Reset kredensial admin lokal
-                </button>
+              <div class="pt-3 border-t border-slate-100 text-center text-[11px] text-slate-500 leading-relaxed">
+                Demi keamanan, reset kata sandi hanya dapat dilakukan dari dalam menu <strong>Pengaturan Admin</strong> atau oleh pemilik Google Sheets di sheet <code>Pengaturan</code>.
               </div>
             ` : ''}
           </div>
@@ -2299,25 +2298,7 @@ function doPost(e) {
         }
       };
 
-      const resetBtn = document.getElementById('btn-reset-admin-pw');
-      if (resetBtn) {
-        resetBtn.onclick = () => {
-          showConfirmModal({
-            title: 'Reset Kredensial Admin?',
-            message: 'Anda akan menghapus kata sandi admin yang tersimpan di browser ini dan dapat membuat kata sandi baru. Data siswa dan soal tidak akan terhapus.',
-            confirmText: 'Reset Kata Sandi',
-            confirmClass: 'bg-red-600 hover:bg-red-700 text-white',
-            onConfirm: () => {
-              writeStore(KEYS.AUTH, { adminPasswordHash: null, adminSessionActive: false });
-              const curP = readStore(KEYS.PENGATURAN, DEFAULT_PENGATURAN);
-              writeStore(KEYS.PENGATURAN, { ...curP, adminPasswordHash: '' });
-              triggerAutoPushIfConfigured();
-              showToast('Kredensial admin direset. Silakan buat kata sandi baru.', 'info');
-              render();
-            }
-          });
-        };
-      }
+
     }
 
     // --- ADMIN PANEL SHELL ---
@@ -3262,6 +3243,34 @@ Kunci: A</pre>
             </button>
           </div>
         </form>
+
+        <form id="form-ubah-pw-admin" class="mt-6 bg-white rounded-2xl border border-slate-200 shadow-sm p-5 sm:p-7 space-y-4 max-w-3xl">
+          <div>
+            <h3 class="text-base font-bold text-navy-900 flex items-center gap-2">
+              <i data-lucide="key-round" class="w-4 h-4 text-skyaccent-600"></i> Ubah Kata Sandi Admin
+            </h3>
+            <p class="text-xs text-slate-500">Hanya dapat diubah setelah Admin berhasil masuk.</p>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-3">
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 uppercase mb-1">Kata Sandi Lama</label>
+              <input id="pw-lama" type="password" required class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 uppercase mb-1">Kata Sandi Baru</label>
+              <input id="pw-baru" type="password" required minlength="4" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm outline-none" />
+            </div>
+            <div>
+              <label class="block text-xs font-semibold text-slate-600 uppercase mb-1">Ulangi Sandi Baru</label>
+              <input id="pw-baru2" type="password" required minlength="4" class="w-full rounded-xl border border-slate-300 px-3 py-2 text-sm outline-none" />
+            </div>
+          </div>
+          <div class="flex justify-end">
+            <button type="submit" class="px-5 py-2.5 rounded-xl bg-skyaccent-600 hover:bg-skyaccent-500 text-white text-xs sm:text-sm font-semibold">
+              Perbarui Kata Sandi Admin
+            </button>
+          </div>
+        </form>
       `;
 
       document.getElementById('form-pengaturan').onsubmit = async (e) => {
@@ -3289,11 +3298,38 @@ Kunci: A</pre>
           acakOpsi: document.getElementById('set-acak-opsi').checked,
           tampilkanHasilSiswa: document.getElementById('set-tampil-hasil').checked,
           aktifkanPin: aktifPin,
-          pinHash: pinHash
+          pinHash: pinHash,
+          adminPasswordHash: p.adminPasswordHash || (readStore(KEYS.AUTH, {}).adminPasswordHash || '')
         };
         writeStore(KEYS.PENGATURAN, updated);
           triggerAutoPushIfConfigured();
         showToast('Pengaturan ujian berhasil diperbarui.', 'success');
+        render();
+      };
+
+      document.getElementById('form-ubah-pw-admin').onsubmit = async (e) => {
+        e.preventDefault();
+        const lama = document.getElementById('pw-lama').value;
+        const baru = document.getElementById('pw-baru').value;
+        const baru2 = document.getElementById('pw-baru2').value;
+        const auth = readStore(KEYS.AUTH, { adminPasswordHash: null, adminSessionActive: true });
+        const curP = readStore(KEYS.PENGATURAN, DEFAULT_PENGATURAN);
+        const curHash = auth.adminPasswordHash || curP.adminPasswordHash;
+
+        const lamaHash = await hashSecret(lama);
+        if (curHash && lamaHash !== curHash) {
+          showToast('Kata sandi lama tidak sesuai.', 'error');
+          return;
+        }
+        if (baru !== baru2) {
+          showToast('Konfirmasi kata sandi baru tidak cocok.', 'error');
+          return;
+        }
+        const newHash = await hashSecret(baru);
+        writeStore(KEYS.AUTH, { adminPasswordHash: newHash, adminSessionActive: true });
+        writeStore(KEYS.PENGATURAN, { ...curP, adminPasswordHash: newHash });
+        triggerAutoPushIfConfigured();
+        showToast('Kata sandi admin berhasil diperbarui.', 'success');
         render();
       };
     }
@@ -3762,5 +3798,5 @@ Kunci: A</pre>
     }
   })();
   </script>
-
-</body></html>
+</body>
+</html>
